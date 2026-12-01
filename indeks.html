@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio - Aprilia Zelita</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #fff; color: #111; }
+  header { background: white; display: flex; justify-content: space-between; align-items: center; padding: 18px 60px; position: sticky; top: 0; box-shadow: 0 3px 20px rgba(0,0,0,0.05); z-index: 999; }
+  .logo { font-weight: 800; font-size: 20px; color: #111; letter-spacing: 1px; text-decoration: none; }
+  .logo span { color: #d4a94f; }
+  nav { display: flex; gap: 28px; align-items: center; }
+  nav a { text-decoration: none; color: #333; font-size: 14px; font-weight: 500; }
+  nav a:hover { color: #101d36; }
+  .btn-talk { background: #101d36; color: white !important; padding: 10px 18px; border-radius: 6px; font-weight: 600; }
+
+  .hero { background: #101d36; color: white; display: flex; justify-content: space-between; align-items: center; padding: 60px 60px 80px; gap: 40px; max-width: 1200px; margin: 0 auto; }
+  .hero-text { flex: 1.2; }
+  .hero-text small { color: #d4a94f; letter-spacing: 3px; font-size: 11px; font-weight: 700; text-transform: uppercase; }
+  .hero-text h1 { font-size: 58px; line-height: 1.1; margin: 18px 0 14px; }
+  .hero-text h1 span { color: #d4a94f; }
+  .hero-text h3 { font-size: 20px; margin-bottom: 14px; }
+  .hero-text p { color: #c1ccdc; line-height: 1.7; font-size: 15px; max-width: 500px; }
+  .buttons { margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn-yellow { background: #d4a94f; color: #111; padding: 12px 26px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 14px; }
+  .btn-outline { border: 1px solid white; color: white; padding: 12px 26px; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 14px; }
+  .social { margin-top: 28px; display: flex; gap: 10px; }
+  .social a { color: white; text-decoration: none; border: 1px solid #40506a; width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; font-size: 12px; font-weight: 700; }
+
+  .hero-img { flex: 1; position: relative; text-align: right; }
+  .hero-img img { width: 380px; height: 480px; object-fit: cover; border-radius: 200px 200px 20px 20px; border: 6px solid rgba(255,255,255,0.2); }
+  .card { position: absolute; bottom: 20px; left: 10px; background: white; color: #111; padding: 12px 18px; border-radius: 10px; display: flex; gap: 10px; align-items: center; box-shadow: 0 10px 30px rgba(0,0,0,0.3); text-align: left; }
+  .card b { font-size: 13px; display: block; }
+  .card small { color: #777; font-size: 11px; }
+
+  .section { padding: 70px 60px; max-width: 1200px; margin: 0 auto; }
+  .section h2 { font-size: 32px; margin-bottom: 10px; }
+  .section h2 span { color: #d4a94f; }
+  .section > p { color: #64748b; margin-bottom: 30px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .box { background: #f5f7fb; padding: 25px; border-radius: 10px; }
+  .box h3 { margin-bottom: 10px; }
+  .box p { color: #64748b; font-size: 14px; line-height: 1.7; }
+  .contact-box { background: #101d36; color: white; padding: 60px 30px; text-align: center; border-radius: 12px; }
+  .contact-box h2 { color: white; }
+  .contact-box p { color: #c1ccdc; margin-bottom: 25px; }
+  footer { background: #0a1427; color: white; padding: 25px 60px; display: flex; justify-content: space-between; align-items: center; }
+
+  @media (max-width: 800px) {
+    header, .hero, .section, footer { padding: 20px; flex-direction: column; }
+    nav { flex-wrap: wrap; justify-content: center; }
+    .hero-text h1 { font-size: 38px; }
+    .hero-img img { width: 100%; height: auto; }
+    .card { position: static; margin-top: 12px; }
+    .grid { grid-template-columns: 1fr; }
+    footer { gap: 10px; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">PORTO<span>FOLIO.</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn-talk">Let's Talk →</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-text">
+    <small>Welcome to my portfolio</small>
+    <h1>Hello, I'm<br><span>Aprilia Zelita</span></h1>
+    <p>Halo! Saya Aprilia Zelita, <h3>Mahasiswa | Data Enthusiast | Digital Learner</h3>
+<p>
+  Halo! Saya Aprilia Zelita, mahasiswa yang tertarik mengolah
+  data dan mempelajari teknologi digital. Saya suka mencari pola
+  dari data, membuat laporan sederhana, dan belajar cara teknologi
+  membantu pengambilan keputusan.
+</p>.</p>
+    <div class="buttons">
+      <a href="#about" class="btn-yellow">Explore My Profile →</a>
+      <a href="#contact" class="btn-outline">Contact Me</a>
+    </div>
+    <div class="social">
+      <a href="https://instagram.com/secondlylita_">IG</a>
+      <a href="#">TT</a>
+      <a href="#">YT</a>
+      <a href="mailto:apriliajelita21@gmail.com">@</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <!-- GANTI NAMA FOTO KAMU DI SINI -->
+    <img src="accets/images/foto april.jpeg.jpeg" alt="Foto Profil Aprilia Zelita">
+    <div class="card">
+      <span style="font-size:24px">📊</span>
+      <div><b>Data & Digital</b><small>Data Enthusiast</small></div>
+    </div>
+</section>
+
+<section class="section" id="about">
+  <h2>Discover My <span>Profile</span></h2>
+  <p>Mengenal lebih dekat profil, perjalanan, dan bidang keahlian saya.</p>
+  <p style="line-height:1.8; color:#333; max-width:800px">Saya suka mengeksplorasi data, mencari pola dari angka-angka, dan mengubahnya menjadi informasi yang mudah dipahami. 
+    Bagi saya, data bukan cuma sekumpulan angka, tapi cerita yang bisa membantu mengambil keputusan yang lebih baik.<br><br>
+  <b>Nama:</b> Aprilia Zelita<br>
+  <b>Lokasi:</b> Amsterdam, Los Angels<br>
+  <b>Instagram:</b> @secondlylita_<br>
+  <b>Email:</b> apriliajelita21@gmail.com</p>
+</section>
+
+<section class="section" id="skills" style="background:#f5f7fb">
+  <h2>Professional <span>Skills</span></h2>
+  <p>Kompetensi yang saya kembangkan.</p>
+  <div class="grid">
+    <section class="section" id="skills" style="background:#f5f7fb">
+  <h2>Professional <span>Skills</span></h2>
+  <p>Kompetensi yang saya kembangkan.</p>
+  <div class="grid">
+    <div class="box"><h3>📊 Data Analysis</h3><p>Mengolah dan menganalisis data untuk menemukan pola dan informasi penting.</p></div>
+    <div class="box"><h3>📈 Data Visualization</h3><p>Menyajikan data dalam bentuk grafik dan diagram agar mudah dipahami.</p></div>
+    <div class="box"><h3>📗 Microsoft Excel</h3><p>Mengolah data, membuat tabel, rumus, dan laporan dengan Excel.</p></div>
+    <div class="box"><h3>🗄️ Database Dasar</h3><p>Memahami penyimpanan data, tabel, dan query dasar untuk mengelola data.</p></div>
+    <div class="box"><h3>💻 Web Development</h3><p>Membuat website portofolio dengan HTML, CSS, dan JavaScript.</p></div>
+    <div class="box"><h3>📝 Digital Literacy</h3><p>Memahami teknologi digital, keamanan data, dan pemanfaatan aplikasi digital.</p></div>
+  </div>
+</section>
+</section>
+
+<section class="section" id="experience">
+  <h2>Education & <span>Experience</span></h2>
+  <p>Perjalanan pendidikan dan pengalaman saya.</p>
+  <div class="grid">
+    <div class="box"><h3>2024 - Sekarang | Asisten Data / Proyek Kampus</h3>
+      <p>Membantu mengolah data, membuat laporan, dan menyusun presentasi dari hasil analisis data.</p></div>
+</section>
+
+<section class="section" id="contact">
+  <div class="contact-box">
+    <small style="color:#d4a94f; letter-spacing:3px; font-weight:700">GET IN TOUCH</small>
+    <h2 style="margin:15px 0">Let's Work Together</h2>
+    <p><p>Terbuka untuk kerja sama proyek data, tugas kelompok, magang, 
+      dan proyek kampus lainnya yang berkaitan dengan pengolahan data dan teknologi digital.</p>.</p>
+    <a href="mailto:apriliajelita21@gmail.com" class="btn-yellow">Contact Me ✈</a>
+  </div>
+</section>
+
+<footer>
+  <a href="#" class="logo" style="color:white">PORTO<span>FOLIO.</span></a>
+  <p style="font-size:12px; color:#9aa8ba">© 2026 Aprilia Zelita. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
